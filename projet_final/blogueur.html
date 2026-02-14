@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blogueur - Publier un article</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100">
+
+<!-- NAV -->
+<nav class="bg-blue-700 text-white p-4 flex justify-between">
+<h1 class="font-bold text-xl">Espace Blogueur</h1>
+<a href="index.html">← Retour accueil</a>
+</nav>
+
+<div class="max-w-4xl mx-auto bg-white p-8 mt-8 shadow rounded-xl">
+
+<h2 class="text-2xl font-bold mb-6 text-center">Publier un nouvel article</h2>
+
+<!-- CONTENU -->
+<h3 class="font-semibold mb-2">Contenu de l'article</h3>
+
+<input id="titre" class="border p-3 w-full mb-3 rounded" placeholder="Titre de l'article">
+
+<textarea id="intro" class="border p-3 w-full mb-3 rounded" placeholder="Introduction"></textarea>
+
+<textarea id="contenu" class="border p-3 w-full mb-3 rounded h-40" placeholder="Corps de l'article"></textarea>
+
+<label class="block mb-1 text-sm">Médias (images / vidéos)</label>
+<input type="file" class="border p-3 w-full mb-3 rounded">
+
+<textarea id="conclusion" class="border p-3 w-full mb-6 rounded" placeholder="Conclusion"></textarea>
+
+
+<!-- SEO -->
+<h3 class="font-semibold mb-2">Référencement Google (SEO)</h3>
+
+<div class="grid grid-cols-2 gap-3">
+<input id="motcle" class="border p-3 rounded" placeholder="Mot-clé principal">
+<input id="cible" class="border p-3 rounded" placeholder="Cible (ex: entrepreneurs)">
+<input id="langue" class="border p-3 rounded" placeholder="Langue du contenu (fr, en)">
+<input id="auteur" class="border p-3 rounded" placeholder="Auteur">
+<input id="url" class="border p-3 rounded" placeholder="Lien de l'article (URL)">
+<input id="zone" class="border p-3 rounded" placeholder="Zone géographique">
+</div>
+
+<input id="seoTitle" class="border p-3 w-full mt-3 rounded" placeholder="Titre SEO">
+
+<textarea id="metaDesc" class="border p-3 w-full mt-3 rounded" placeholder="Méta-description"></textarea>
+
+<textarea id="htags" class="border p-3 w-full mt-3 rounded" placeholder="Hiérarchie titres (H1, H2, H3)"></textarea>
+
+<input id="alt" class="border p-3 w-full mt-3 rounded" placeholder="Texte alternatif images (alt)">
+
+<!-- BTN -->
+<div class="text-center mt-6">
+<button onclick="soumettreArticle()"
+class="bg-green-600 text-white px-8 py-3 rounded-lg hover:bg-green-700">
+Publier l'article
+</button>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

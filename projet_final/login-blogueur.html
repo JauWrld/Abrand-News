@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Connexion Blogueur</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-gray-100 flex items-center justify-center h-screen">
+    <div class="bg-white p-8 shadow rounded w-96">
+      <h2 class="text-2xl font-bold mb-4">Connexion Blogueur</h2>
+
+      <input id="user" class="border p-3 w-full mb-3" placeholder="Login" />
+      <input
+        id="pass"
+        type="password"
+        class="border p-3 w-full mb-3"
+        placeholder="Mot de passe"
+      />
+
+      <button
+        onclick="loginBlogueur()"
+        class="bg-blue-700 text-white w-full p-3 rounded"
+      >
+        Se connecter
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
